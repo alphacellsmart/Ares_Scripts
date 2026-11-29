@@ -1,5 +1,57 @@
 [
   {
+    "rscriptsId": "6b0a6991e20ae7d019f1d3c9",
+    "slug": "anime-adventures-event-quester-raids-and-summons-67Nn",
+    "title": "Anime Adventures Event Quester Raids and Summons",
+    "jogo": "[❄️💫CHRISTMAS] Anime Adventures",
+    "place_id": "8304191830",
+    "hub": "@bloomgirl",
+    "creditos": "bloomgirl",
+    "loadstringOriginal": "https://rscripts.net/raw/anime-adventures-event-quester-raids-and-summons_1795844497225_Df6NNaUmrW.txt",
+    "rawScript": "https://rscripts.net/raw/anime-adventures-event-quester-raids-and-summons_1795844497225_Df6NNaUmrW.txt",
+    "keyless": true,
+    "compatible": [
+      "Delta",
+      "Mobile"
+    ],
+    "descricao": "Keyless • Compatible with Delta",
+    "description": "Anime Adventures summer hunt edition with the full quest loopFeatures: Auto StoryAuto RaidAuto Legend StageAuto CardsAuto DungeonAuto MatchesAuto QuestAuto Pearl ExchangeAuto Claim BingoDaily Reward ClaimsAuto Trait RerollAuto EvolveAuto SummonAuto Place with Placement ModeAuto Buy ShopAuto UnitsAut",
+    "thumbnail": "https://rscripts.net/assets/games/8304191830-thumb-3a791889a8e6b449.webp",
+    "mobileReady": true,
+    "paid": false,
+    "likes": 0,
+    "views": 8,
+    "source": "rscripts",
+    "fetchedAt": "2026-11-29T05:58:47.290Z",
+    "status": "pending"
+  },
+  {
+    "rscriptsId": "6b02761fa845a77d6058d73b",
+    "slug": "anime-adventures-or-auto-farm-auto-place-auto-pearl-orno-key-i9i4",
+    "title": "Anime Adventures | Auto Farm, Auto Place, Auto Pearl |No Key",
+    "jogo": "Anime Adventures",
+    "place_id": "8304191830",
+    "hub": "@Immortal",
+    "creditos": "Immortal",
+    "loadstringOriginal": "https://rscripts.net/raw/anime-adventures-or-auto-farm-auto-place-auto-pearl-orno-key_1795323423811_Pm2Zr9sxDe.txt",
+    "rawScript": "https://rscripts.net/raw/anime-adventures-or-auto-farm-auto-place-auto-pearl-orno-key_1795323423811_Pm2Zr9sxDe.txt",
+    "keyless": true,
+    "compatible": [
+      "Delta",
+      "Mobile"
+    ],
+    "descricao": "Keyless • Compatible with Delta",
+    "description": "Play- Auto Join: story mode, pick world, act and difficulty, friends only option- Auto Next Story Act to push through the story- Auto Claim Daily Reward, Quests and Battlepass- Redeem CodesFarm- Auto Place Units with placement styles (best coverage, spawn side, middle, base side), unit spacing and m",
+    "thumbnail": "https://rscripts.net/assets/games/8304191830-thumb-3a791889a8e6b449.webp",
+    "mobileReady": true,
+    "paid": false,
+    "likes": 6,
+    "views": 669,
+    "source": "rscripts-top-games",
+    "fetchedAt": "2026-11-29T05:58:40.003Z",
+    "status": "pending"
+  },
+  {
     "rscriptsId": "6b09d9d0cd55f0a2abc64364",
     "slug": "ball-knowledge-2jDH",
     "title": "[🧠] Ball Knowledge",
