@@ -1,5 +1,31 @@
 [
   {
+    "rscriptsId": "6b2832b0452e620126afdabb",
+    "slug": "2cep-or-keyless-or-throw-magnet-for-treasure-X2AV",
+    "title": "2cep | keyless | throw magnet for treasure",
+    "jogo": "[🎄]Throw Magnet For Treasure",
+    "place_id": "112755014240984",
+    "hub": "@2cep",
+    "creditos": "2cep",
+    "loadstringOriginal": "https://rscripts.net/raw/2cep-or-keyless-or-throw-magnet-for-treasure_1797796528047_rwGZI1Kepu.txt",
+    "rawScript": "https://rscripts.net/raw/2cep-or-keyless-or-throw-magnet-for-treasure_1797796528047_rwGZI1Kepu.txt",
+    "keyless": true,
+    "compatible": [
+      "Delta",
+      "Mobile"
+    ],
+    "descricao": "Keyless • Compatible with Delta",
+    "description": "idk work for pc or nomainauto farminstant catchauto playauto 2x rep",
+    "thumbnail": "https://rscripts.net/assets/games/112755014240984-thumb-8661e45692f3c74d.webp",
+    "mobileReady": true,
+    "paid": false,
+    "likes": 0,
+    "views": 6,
+    "source": "rscripts",
+    "fetchedAt": "2026-12-20T21:11:10.725Z",
+    "status": "pending"
+  },
+  {
     "rscriptsId": "6b27f5c6b2861dd44bd9984f",
     "slug": "ftap-stickman-fe-kicp",
     "title": "FTAP Stickman FE (unstable)",
